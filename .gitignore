@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+pytest_tmp/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local private runtime data
+data/
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
