@@ -9,6 +9,7 @@ pytest_tmp/
 .mypy_cache/
 .venv/
 venv/
+*.egg-info/
 
 # Local private runtime data
 data/

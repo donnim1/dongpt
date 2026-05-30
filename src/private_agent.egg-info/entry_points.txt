@@ -1,2 +1,0 @@
-[console_scripts]
-private-agent = private_agent.ui.cli:main
